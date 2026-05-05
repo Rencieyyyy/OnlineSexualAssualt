@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPredators| 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="logo-group">
+                <div class="logo-box">
+                    <img src="logo1.png" id="logo-display" alt="Logo">
+                </div>
+                <div class="logo-text">
+                    <span class="title">iPredators</span>
+                    <span class="subtitle">May 12,2026 | IHGR</span>
+                </div>
+            </div>
+
+            <ul class="desktop-menu">
+                <li><a href="#About" class="nav-link">About Us</a></li>
+                
+                <li><a href="#Date" class="nav-link">Date &amp; Zoom</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn" id="reg-btn">Cases <span class="drop-arrow">▼</span></button>
+                    <div class="dropdown-content" id="drop-menu">
+                        <a href="#case1" class="case-link">Case  1</a>
+                        <a href="#case2" class="case-link">Case  2</a>
+                        <a href="#case3" class="case-link">Case  3</a>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- FIXED: burger is now visible and properly structured -->
+            <button class="burger" id="burger-trigger" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <div class="overlay" id="menu-overlay"></div>
+
+        <div class="side-drawer" id="side-drawer" aria-hidden="true">
+            <button class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+            <nav class="drawer-nav">
+                <a href="#About" class="drawer-link">About Us</a>
+                
+                <a href="#Date" class="drawer-link">Date &amp; Zoom</a>
+                <div class="drawer-divider"></div>
+                <p class="drawer-label">Cases</p>
+                <div class="case-grid">
+                    <a href="#case1" class="case-btn">Case 1</a>
+                    <a href="#case2" class="case-btn">Case 2</a>
+                    <a href="#case3" class="case-btn">Case 3</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-container">
+            <div class="parallax-bg" id="parallax-target"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-text-block">
+                    <h1 class="connected-title">
+                        <span class="word1">"Defending Childhood in a</span>
+                        <span class="bridge">Connected World"</span>
+                     
+                    </h1>
+                    <p class="hero-description">
+                      " Expose. Protect.  Prevent. ” 
+                    </p>
+                   <a href="#About" class="hero-cta-btn">
+    Campaign Video
+    <span class="arrow">→</span>
+</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="About">
+            <div class="about-container">
+                <div class="about-header">
+                    <span class="section-tag">INTERHOSPITAL GRANDROUNDS</span>
+                    <h2 class="section-heading">
+ <span>Western Visayas Medical Center</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-poster-box">
+                        <img src="poster 2.png" alt="Advocacy Poster" class="about-poster">
+                        <div class="poster-accent"></div>
+                    </div>
+
+                    <div class="about-details">
+                        <p class="lead-text">
+                            Let us step into the digital world and marvel at its endless possibilities. 
+                        </p>
+                        <div class="description-body">
+                            <p>It is vibrant, fast-paced, and deeply engaging—almost addictive. We are drawn in by its colors, immersed in an alternate reality that feels exciting and safe. But behind the screen lies a quieter truth—a silent pandemic, a hidden danger that preys on our most vulnerable: our children.</p>
+                        </div>
+<div class="video-wrapper">
+    <video controls width="100%" playsinline>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="speakers-section-vibrant" id="Speakers">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag-dark">iPredators</span>
+                <h2 class="heading-white">Child Exploitation in the <span>Digital Era</span></h2>
+            </div>
+
+            <div class="featured-presenter">
+                <div class="speaker-card-premium featured-card">
+                    <div class="speaker-image-container">
+                        <img src="speaker1.png" alt="Marian Carmila Lauricio" class="speaker-img">
+                        <div class="role-badge">Presenter</div>
+                    </div>
+                    <div class="speaker-info-box">
+                        <h3 class="speaker-name-dark">Marian Carmila Lauricio, MD</h3>
+                        <p class="speaker-role-dark">Level II Pediatric Resident</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="expert-divider">
+                <span class="tag-dark">Expert Voices & Reactors</span>
+            </div>
+
+            <div class="speaker-grid">
+                <div class="speaker-card-premium">
+                    <div class="speaker-image-container">
+                        <img src="speaker2.png" alt="Bernadette J. Madrid" class="speaker-img">
+                        <div class="role-badge reactor">Reactor</div>
+                    </div>
+                    <div class="speaker-info-box">
+                        <h3 class="speaker-name-dark">Bernadette J. Madrid, MD, FPPS</h3>
+                        <p class="speaker-role-dark">Executive Director, Child Protection Network Foundation Inc.</p>
+                    </div>
+                </div>
+
+                <div class="speaker-card-premium">
+                    <div class="speaker-image-container">
+                        <img src="speaker3.png" alt="Sir Jorge Salang" class="speaker-img">
+                        <div class="role-badge reactor">Reactor</div>
+                    </div>
+                    <div class="speaker-info-box">
+                        <h3 class="speaker-name-dark">Sir Jorge Salang</h3>
+                        <p class="speaker-role-dark">IJM | Internet Crimes Against Children Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="event-details-section" id="Date">
+    <div class="details-container">
+        <div class="detail-box">
+            <span class="detail-tag">Schedule</span>
+            <h2 class="detail-title">MAY 12, 2026</h2>
+            <p class="detail-subtitle">Tuesday | 4:00 PM (PST)</p>
+        </div>
+
+        <div class="detail-divider"></div>
+
+        <div class="detail-box">
+    <span class="detail-tag">Access</span>
+    <h2 class="detail-title">VIA ZOOM</h2>
+    <div class="zoom-info">
+        <a href="https://us02web.zoom.us/meeting/register/5LyBhkedTWyoq232T4msaQ#/registration" class="zoom-link-btn">Register for Zoom Meeting →</a>
+        <div class="zoom-credentials">
+            <span><strong>Passcode:</strong> Available after registration</span>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+    
+
+<section class="pps-unified-section" id="PPS">
+    <div class="container">
+        <div class="pps-grid">
+            
+            <div class="pps-officers-side">
+                <div class="pps-header-small">
+                    <h2 class="pps-title-main">PHILIPPINE PEDIATRIC SOCIETY</h2>
+                    <h3 class="pps-chapter">Western Visayas Chapter</h3>
+                    <p class="pps-years">Officers 2024-2026</p>
+                </div>
+
+                <div class="pps-table-box">
+                    <table class="pps-table">
+                        <tr><td><strong>President:</strong></td><td class="pps-name">Patrizia M. Nafarrete, MD</td></tr>
+                        <tr><td><strong>Vice President:</strong></td><td class="pps-name">Ma. Sancha Pauline A. Garcia, MD</td></tr>
+                        <tr><td><strong>Secretary:</strong></td><td class="pps-name">Celina C. Gellada, MD</td></tr>
+                        <tr><td><strong>Treasurer:</strong></td><td class="pps-name">Arlene L. Tirador, MD</td></tr>
+                        <tr><td><strong>PRO:</strong></td><td class="pps-name">Ma. Maita D. Sarinas, MD</td></tr>
+                    </table>
+                </div>
+
+                <div class="pps-subsidiary">
+                    <div class="sub-group">
+                        <h4>BOARD MEMBERS</h4>
+                        <p>John Andrew T. Camposano, MD | Rosemarie P. Ganzon, MD | Ma. Donna Divina B. Jordan, MD</p>
+                    </div>
+                    <div class="sub-group">
+                        <h4>LIASON OFFICERS</h4>
+                        <p>Maria Zeida Z. Tolentino, MD (Aklan) | Lou Michelle U. Pechueco, MD (Antique) | Jerrymae R. Blasurca, MD (Capiz)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pps-hymn-side">
+                <h2 class="hymn-red-title">PHILIPPINE PEDIATRIC SOCIETY HYMN</h2>
+                
+                <div class="hymn-content">
+                    <p class="hymn-text">
+                        Pediatricians we are, Gathered here and afar<br>
+                        Called to offer our lives for a cause<br>
+                        For our children, we strive, To sustain the health and life<br>
+                        Dedicated we rise to this cause
+                    </p>
+
+                    <div class="hymn-logo-wrap">
+                        <div class="hymn-line"></div>
+                        <img src="logo2.png" alt="PPS Logo" class="center-logo">
+                        <div class="hymn-line"></div>
+                    </div>
+
+                    <div class="hymn-chorus-box">
+                        <span class="chorus-label">Chorus</span>
+                        <p class="hymn-text bold-italic">
+                            To the call we respond, With one vision, we bond<br>
+                            All the children of the land. We vow to serve and far beyond<br>
+                            For God’s tender, loving hand, We proudly stand
+                        </p>
+                        <p class="repeat-tag">(Repeat Chorus)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="prog-wrap">
+  <div class="prog-header">
+    <p class="prog-eyebrow">IHGR · May 12, 2026</p>
+    <h2 class="prog-title">Programme</h2>
+    <div class="prog-divider"></div>
+  </div>
+
+  <div class="prog-list">
+    <div class="prog-row">
+      <div class="prog-num">I</div>
+      <div class="prog-body"><p class="prog-label">Invocation</p></div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">II</div>
+      <div class="prog-body"><p class="prog-label">Philippine National Anthem</p></div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">III</div>
+      <div class="prog-body"><p class="prog-label">PPS Hymn</p></div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">IV</div>
+      <div class="prog-body">
+        <p class="prog-label">Welcome Remarks</p>
+        <p class="prog-name">Teresa Martirez-Hallegado, MD, FPPS, FPAPP</p>
+        <p class="prog-subrole">Chairman, Department of Pediatrics</p>
+      </div>
+    </div>
+
+    <div class="prog-row prog-highlight">
+      <div class="prog-num">V</div>
+      <div class="prog-body">
+        <p class="prog-label">Case Presentation</p>
+        <span class="prog-case-title">"iPredators: Child Exploitation in the Digital Age"</span>
+        <p class="prog-name">Marian Carmila Lauricio, MD</p>
+        <p class="prog-subrole">Level II Pediatric Resident</p>
+      </div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">VI</div>
+      <div class="prog-body">
+        <p class="prog-label">Introduction of Reactors</p>
+        <p class="prog-name">Hazyl B. Villareal, MD, FPPS, FPNSP, FPNA</p>
+      </div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">VII</div>
+      <div class="prog-body">
+        <p class="prog-label">Reactors</p>
+        <div class="prog-reactor-item">
+          <p class="prog-name"><span class="badge-dot"></span> Bernadette J. Madrid, MD, FPPS</p>
+          <p class="prog-subrole">Executive Director, Child Protection Network Foundation Inc.</p>
+        </div>
+        <div class="prog-reactor-item">
+          <p class="prog-name"><span class="badge-dot"></span> Sir Jorge Salang, IJM</p>
+          <p class="prog-subrole">Internet Crimes Against Children Specialist</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">VIII</div>
+      <div class="prog-body">
+        <p class="prog-label">Open Forum</p>
+        <p class="prog-name">Moderator: Imee Heart Sorbito-Francisco, MD,DPPS</p>
+        <p class="prog-subrole"> Medical Officer IV (Women and Child Protection Unit)</p>
+      </div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">IX</div>
+      <div class="prog-body"><p class="prog-label">Awarding</p></div>
+    </div>
+
+    <div class="prog-row">
+      <div class="prog-num">X</div>
+      <div class="prog-body">
+        <p class="prog-label">Closing Remarks</p>
+        <p class="prog-name">Dr. Patrizia M. Nafarrete, MD, FPPS</p>
+        <p class="prog-subrole">President, WV Chapter</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="prog-emcee-area">
+    <p class="emcee-tag">Emcee</p>
+    <p class="prog-name">Mae Ann Rizalyn J. Allam, MD, FPPS</p>
+    <p class="prog-subrole">Assistant Training Officer, Department of Pediatrics</p>
+    <p class="prog-subrole">Head, Western Visayas Medical Center (Women and Child Protection Unit)</p>
+  </div>
+</div>
+
+<section id="case1" class="case-section">
+    <div class="container">
+
+        <header style="text-align: center; margin-bottom: 40px;">
+            <span class="label">Case 1</span>
+            <h1 style="font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--navy-dark);">"Situationship to Romantic"</h1>
+        </header>
+
+        <div class="hero-image-space">
+            <img src="image3.png" alt="Seminar Awareness Banner" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+
+        <div class="text-card" style="border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 40px; line-height: 1.9;">
+
+            <p style="text-indent: 3em;">This is the story of "Sheena", a 13-year-old grade 8 student, who came in for a medico-legal evaluation following an alleged online sexual exploitation that happened on October 31, 2025. Her story began with a private message on Facebook Messenger from someone calling himself "Josh."</p>
+
+            <p style="text-indent: 3em;">"Josh" claimed to be a 16-year-old male, residing in a nearby town. The initial interaction consisted of casual conversations and getting to know each other. For about a month, the conversations became more frequent and personal. The relationship was described as a "situationship," reflecting a developing emotional connection without a clearly defined commitment.</p>
+
+            <p style="text-indent: 3em;">After two months, what began as simple conversations had grown into what Sheena believed was a real romantic relationship. It was during this time that Josh began asking for selfies and personal photographs. Sheena shared that he made her feel that these requests were a natural part of their relationship. As she recalled, "Kay migohay kami, kinanglan ko mag send pictures."</p>
+
+            <p style="text-indent: 3em;">These requests gradually escalated to demands for nude images, "Ma send siya sang iya private part dayon hambalan niya ako na ako naman ma send", to which Sheena hesitantly complied. "Josh" also requested her to send video recordings and engage in phone sex, "Gina sugo ya ko nga kaptan kag hampang-hampangan akon boobs" and "i-finger ko kuno akon private part".</p>
+
+            <p style="text-indent: 3em;">The exploitation came to light when her aunt noticed that she had become unusually secretive with her phone. One night, while Sheena was asleep, her aunt and older sister checked her Messenger and discovered sexually explicit conversations. When confronted, Sheena disclosed what had happened. She was instructed to ask the perpetrator to delete the images and videos. Her Facebook account was then deactivated to prevent further contact from the perpetrator. They then reported to the Women and Children Protection Unit (WCPU) for investigation and intervention.</p>
+
+            <p style="text-indent: 3em;">The past medical and family history were unremarkable.</p>
+
+            <p style="text-indent: 3em;">Sheena is the second of three siblings. Her father, 35, works as a construction worker, while her mother, 34, has been working overseas in Lebanon as a domestic helper for the past 12 years. During this period, Sheena has not seen her mother and communicates with her only through occasional chats and video calls. Both her parents provide financial support for the household.</p>
+
+            <p style="text-indent: 3em;">Sheena reports having a close relationship with her siblings and describes their bond as supportive. However, she has limited interaction with her father due to the demands of his work. Throughout her childhood, Sheena experienced frequent changes in residence due to her father's employment, often staying with relatives. Sheena is a grade 8 student at a local high school. She is an honors student with good academic performance. She has many friends and good relationships with her classmates.</p>
+
+            <p style="text-indent: 3em;">Sheena disclosed a history of prior sexual abuse perpetrated by her 30-year-old maternal uncle when she was 12 years old, approximately 5 months prior her consultation at the Women and Children Protection Unit (WCPU). At the time, she was living in a small two-bedroom bungalow shared by three families. The crowded living conditions required multiple adults and children to sleep in the same room, with only a curtain serving as a divider, resulting in minimal privacy and supervision. During one night, Sheena was sexually assaulted by her uncle against her will. The following morning, she disclosed the incident to her aunt; however, the latter refused to believe her. She also informed her aunt's husband, who similarly dismissed her disclosure and stated that if she had been raped, she would have had vaginal bleeding. As a result, Sheena began to doubt her experience and chose not to disclose the incident further. She denies smoking, alcohol, or drug use, and has no active suicidal thoughts, though she had fleeting thoughts of running away.</p>
+
+            <p style="text-indent: 3em;">During the consultation at the WCPU, consent for physical examination was obtained from her guardian, and she was interviewed separately. Upon evaluation, she was alert, oriented, and stable, with no visible trauma. Physical exam was unremarkable. Genital exam showed an estrogenized hymen and bilateral genital warts. Bilateral genital warts confirm mucosal contact with infective bodily secretions, most likely due to sexual abuse. Diagnostic workup, including complete blood count, urinalysis, pregnancy test, RPR, HBsAg, HIV, and vaginal smear, yielded unremarkable results.</p>
+
+            <p style="text-indent: 3em;">Management required a trauma-informed and multidisciplinary approach addressing her safety, medical, psychological, and legal needs. As the patient was residing with her maternal uncle, the alleged perpetrator of her prior sexual abuse, immediate protective measures were initiated. She was rescued and placed under protective care in coordination with the Department of Social Welfare and Development (DSWD) and the local government unit, and was temporarily transferred to a safe shelter. A comprehensive medico-legal evaluation was conducted with appropriate documentation. Psychosocial support was initiated, including validation of her disclosure and referral for mental health services. Psychological evaluation revealed Acute Stress Reaction, for which she received counseling with regular follow-up. Family assessment and counseling were also conducted, particularly to address caregiver disbelief and promote a supportive environment. Subsequently, after ensuring safety, Sheena was reunited with her siblings and placed under the care of her father. Sheena’s story tells us that behind every message in the dark corners of the internet, a child may be silently losing their safety, innocence, and voice.</p>
+
+        </div>
+
+        <footer style="background: #001B34; padding: 60px; border-radius: 24px; text-align: center; margin-top: 40px;">
+            <p style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: white; font-style: italic;">
+                "Behind every message in the dark corners of the internet, a child may be silently losing their safety, innocence, and voice."
+            </p>
+        </footer>
+
+    </div>
+</section>
+
+<section id="case2" class="case-section">
+    <div class="container">
+
+        <header style="text-align: center; margin-bottom: 40px;">
+            <span class="label">Case 2</span>
+            <h1 style="font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--navy-dark);">"Role Playing"</h1>
+        </header>
+
+        <div class="hero-image-space">
+            <img src="image5.png" alt="Role Playing Case Banner" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+
+        <div class="text-card" style="border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 40px; line-height: 1.9;">
+
+            <p style="text-indent: 3em;">Lea, a 17-year-old, came to the OPD concerned about her abnormal vaginal discharge, saying: "Mapa-checkup ko if may infection ko kay ang akon discharge daw indi na normal."</p>
+
+            <p style="text-indent: 3em;">But Lea's predicament was not as simple as it seemed. What initially seemed like a routine consultation would later reveal how her online interactions in a Role-Playing Simulation (RPS) community on Facebook led to a series of unfortunate events. According to Lea, she joined the role-playing community during the pandemic as a way to cope with isolation. These forums are online spaces where users assume fictional or alternate identities and interact as part of a shared story. While engaging with many adolescents, the anonymity of these platforms makes it difficult to verify identities, creating opportunities for manipulation and exploitation.</p>
+
+            <p style="text-indent: 3em;">She initially engaged in casual and friendly conversations with a user named "Kent," who claimed to be a 20-year-old male. At first, their exchanges were simple greetings and small talk. However, over the course of a month, the interactions became increasingly personal. Kent began requesting photos of Lea while refusing to share any of his own, gradually changing the dynamic of their relationship.</p>
+
+            <p style="text-indent: 3em;">Their conversations gradually shifted toward sexual topics and video calls. Kent persuaded Lea to participate in video calls during which he would answer while naked, with the camera directed toward his genitalia, and would encourage Lea to do the same. He instructed Lea to remove her clothes, "Gina sugo ya ko nga ubahon akon bayo." He also asked her to touch her breasts and masturbate, stating: "nga kaptan ko akon boobs kag i-finger ko akon self." Lea reported engaging in three sexually explicit video calls, later discovering that Kent had secretly recorded them without her knowledge.</p>
+
+            <p style="text-indent: 3em;">After two weeks, Lea grew uncomfortable with the sexual nature of their interactions and tried to end communication, saying: "Untaton ta na ni kay indi na nami." Kent then revealed that he had secretly recorded their previous video calls, sending her a screenshot as proof. He threatened to share the videos with her schoolmates and teachers unless she complied with his demands.</p>
+
+            <p style="text-indent: 3em;">Lea was so scared of being exposed and embarrassed, so she complied by sending another explicit photo of herself naked, in the hope that Kent would stop threatening her. He did not. Instead, Kent instructed her to meet another person in a boarding house, engage in sexual activity with him, and record it. Under intense psychological pressure and fear, Lea felt forced to comply.</p>
+
+            <p style="text-indent: 3em;">Upon arriving at the location, Lea was met by a man she had never seen before. She described him as short, light-skinned, and about her age. Once she entered the boarding house, the stranger told her to wash up, after which they had sexual intercourse. "Pag-abot didto sa boarding house, gin pa hugas ya pa ako una sa CR kag pagkatapos may natabo sa amon." During that time, Lea felt that she did not have a choice; she felt powerless and only wanted to have it over and done with, saying: "Sa time nga ni daw wala naman ko ginpilit kay gusto ko na lang gid matapos." She recalled an unusual odor from the man's genital area, but ignored it, desperate for the ordeal to be over.</p>
+
+            <p style="text-indent: 3em;">About three weeks later, Lea began to notice foul-smelling, whitish vaginal discharge. This prompted her to disclose the incident to her mother, who then brought her to the OPD and eventually the Women and Children Protection Unit (WCPU) for further evaluation.</p>
+
+            <p style="text-indent: 3em;">Kent continued demanding videos with sexual content, but Lea eventually refused and stopped replying: "Gapangayo pa gid siya video, pero indi na ko… Wala ko na siya ginreplyan." After three days of silence, he ceased contact. She later learned that he had tried to reach a classmate, offering money for information about her, but the classmate did not respond.</p>
+
+            <p style="text-indent: 3em;">Past medical and family history were unremarkable.</p>
+
+            <p style="text-indent: 3em;">Lea, an only child, was raised primarily by her mother after her parents separated when she was 14. She has had no communication with her estranged father since 2023. Lea is a Grade 12 honors student at one of the city's prestigious universities. She is also active in the Student Council and maintains positive relationships with peers and teachers. She denies smoking, alcohol, or drug use. She enjoys singing, reading, and spending 5–6 hours daily on social media.</p>
+
+            <p style="text-indent: 3em;">Menarche occurred at 8, coitarche at 16, and she had a prior three-month romantic relationship in early 2025, with a history of consensual sexual activity. Concerned for her online safety, she deactivated her Facebook account and has since become more cautious and guarded in her use of social media.</p>
+
+            <p style="text-indent: 3em;">Upon examination, the patient was stable, alert, and without visible trauma. Physical examination was unremarkable. Secondary sexual characteristics were described as Tanner Stage IV, with an estrogenized hymen and a completely healed laceration at the 7 o'clock position, indicative of penetrating trauma. Laboratory work-up — including CBC, urinalysis, pregnancy test, RPR, HBsAg, and vaginal smear — was unremarkable, showing no evidence of active infection or spermatozoa. A comprehensive medico-legal evaluation was performed, with meticulous and objective documentation of findings. Psychosocial support was initiated, and the patient was referred to the Department of Psychiatry for further evaluation and management with follow-up scheduled after one week.Lea’s dark experience of abuse and exploitation at the hands of an online predator, leading to an even more tragic fate of being raped by a stranger, is a grim illustration that the dangers of the virtual world can extend far beyond the screen. </p>
+
+        </div>
+
+        <footer style="background: #001B34; padding: 60px; border-radius: 24px; text-align: center; margin-top: 40px;">
+            <p style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: white; font-style: italic;">
+                "Lea's dark experience of abuse and exploitation at the hands of an online predator, leading to an even more tragic fate of being raped by a stranger, is a grim illustration that the dangers of the virtual world can extend far beyond the screen."
+            </p>
+        </footer>
+
+    </div>
+</section>
+<section id="case3" class="case-section">
+    <div class="container">
+
+        <header style="text-align: center; margin-bottom: 40px;">
+            <span class="label">Case 3</span>
+            <h1 style="font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--navy-dark);">"Blox Master"</h1>
+        </header>
+
+        <div class="hero-image-space">
+            <img src="roblox boy.png" alt="Online Gaming Safety Awareness" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+
+        <div class="text-card" style="border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 40px; line-height: 1.9;">
+
+            <p style="text-indent: 3em;">Jen, an 11-year-old girl, presented for a medico-legal evaluation for alleged online sexual abuse. In March 2023, her parents gave her a cellphone to assist with schoolwork — unknowingly opening the door to the online gaming world.</p>
+
+            <p style="text-indent: 3em;">While playing Roblox, the patient received a chat invitation from an unfamiliar user who invited her to join a "mini-game." What initially began as casual, game-related interactions gradually increased in frequency and became more personal in nature. The user, identified as "BloxMaster_01," who claimed to be a 14-year-old boy, initiated friendly conversations, offered attention and compliments, and maintained regular communication, thereby establishing rapport.</p>
+
+            <p style="text-indent: 3em;">Over the following weeks, "BloxMaster_01" progressively gained the patient's trust through consistent interaction, including friendly exchanges, compliments, and harmless questions. He further reinforced the relationship by sending "Robux", the game's virtual currency, which Jen used to improve her in-game Avatar. As communication evolved, the content shifted from gameplay to more frequent and emotionally oriented exchanges, including daily greetings and check-ins such as "Good morning," "Have you eaten?" and "I miss you".</p>
+
+            <p style="text-indent: 3em;">Gradually, he moved her away from the safety of the game, sending a link and instructing her to continue the conversation on Viber, where he created a private group chat using two accounts to control the interaction. He also started sending money through GCash, ranging from ₱100 to ₱500, to further enhance her positive regard towards him.</p>
+
+            <p style="text-indent: 3em;">What began in the guise of friendship quickly escalated to emotional manipulation, bribery, and sexual solicitation. Gradually, BloxMaster began demanding personal photographs of Jen, and later requested her to join in video calls, during which he insisted that she turn on her camera while he kept his own face hidden. BloxMaster carefully chose moments when Jen's parents were not at home, tightening his control over their interaction. Over time, he took advantage of her parents' physical absence and manipulated her emotionally, repeatedly telling her that he was the only one who truly loved and cared for her. The retrieved chat logs revealed the depth of this influence. Jen even expressed a desire to run away from home to be with him, believing that he was the only person who understood her.</p>
+
+            <p style="text-indent: 3em;">Six months later, Jen's mother found out about the online interactions. One night, Jen's mother found her phone still active and unlocked beside her. Upon lifting the sheets to tuck her child in, Jen's mother discovered two smooth-capped pens with tips inserted inside her child's vaginal opening. She then saw an active Viber group chat containing sexual conversations and exchanged media between Jen and 'BloxMaster,' which confirmed her concerns. Realizing the gravity of the situation, she immediately reported the incident to authorities, and Jen was referred to the Women and Children Protection Unit (WCPU) for urgent evaluation and protection.</p>
+
+            <p style="text-indent: 3em;">Jen's medical history was unremarkable. Her paternal grandmother has a history of hypertension and diabetes.</p>
+
+            <p style="text-indent: 3em;">Jen, an 11-year-old only child, lives with her parents. Her father is a government driver, while her mother is a vegetable vendor, but Jen is often left unsupervised due to their work commitments. She is a Grade 6 student with generally good academic performance, yet her social world is limited. Since Grade 5, Jen reported being bullied by her classmates and peers over her unique fashion style, which pushed her into isolation, leaving her without close friends. Seeking connection and escape, she turned to online gaming, particularly Roblox, as her primary social outlet, unknowingly stepping into a space where predators could easily find her.</p>
+
+            <p style="text-indent: 3em;">According to Jen's mother: "Halin magbuhi asta magtulog naunay na siya sa cellphone ya. Gapang-lock pa kwarto." Jen denies smoking, alcohol, or drug use. Before the incident, she had no age-appropriate knowledge of sexual health, and this was her first exposure to sexualized content. She denies having active suicidal ideation, though chat logs revealed thoughts of running away. Following the incident, her parents confiscated her phone to protect her from further online harm.</p>
+
+            <p style="text-indent: 3em;">On examination, Jen was alert, oriented, and cooperative, with stable vital signs. Systemic evaluation revealed no evidence of physical trauma. Pubertal development was consistent with Tanner Stage III, and genital examination showed intact external genitalia and hymen, with no signs of acute or healed injury.</p>
+
+            <p style="text-indent: 3em;">Although her physical examination was unremarkable, the psychological impact of online exploitation remains significant. She was referred for psychological evaluation and counseling, received supportive guidance, and was safely discharged.</p>
+
+            <p style="text-indent: 3em;">Jen, a young, innocent girl interested only in play, fun, and making friends, was not spared from the perils of online abuse, despite being in an environment deemed safe and welcoming for children. Her story is a stark reminder that we have an immense responsibility to protect them both online and offline.</p>
+
+        </div>
+
+        <footer style="background: #001B34; padding: 60px; border-radius: 24px; text-align: center; margin-top: 40px;">
+            <p style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: white; font-style: italic;">
+                "Her story is a stark reminder that we have an immense responsibility to protect them both online and offline."
+            </p>
+        </footer>
+
+    </div>
+</section>
+
+ <section class="thankyou-section">
+ 
+    <!-- Heading -->
+    <div class="ty-heading-wrap">
+      <h2 class="ty-heading">Thank <span>You</span></h2>
+      <div class="ty-divider"></div>
+    </div>
+ 
+    <!-- 4 Logos Horizontal -->
+    <div class="ty-logos-row">
+ 
+      <div class="ty-logo-item">
+        <div class="ty-logo-circle">
+          <img src="logo1.png" alt="Logo 1"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="ty-logo-fallback">logo1.png</div>
+        </div>
+      </div>
+ 
+      <div class="ty-logo-item">
+        <div class="ty-logo-circle">
+          <img src="logo2.png" alt="Logo 2"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="ty-logo-fallback">logo2.png</div>
+        </div>
+      </div>
+ 
+      <div class="ty-logo-item">
+        <div class="ty-logo-circle">
+          <img src="logo3.png" alt="Logo 3"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="ty-logo-fallback">logo3.png</div>
+        </div>
+      </div>
+ 
+      <div class="ty-logo-item">
+        <div class="ty-logo-circle">
+          <img src="logo4.png" alt="Logo 4"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="ty-logo-fallback">logo4.png</div>
+        </div>
+      </div>
+ 
+    </div>
+    <!-- /Logos Row -->
+ 
+  </section>
+  <!-- ===================== END THANK YOU SECTION ===================== -->
+ 
+
+    <script src="script.js"></script>
+</body>
+</html>
